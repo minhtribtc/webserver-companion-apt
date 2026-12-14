@@ -1,0 +1,33 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+X-Webserver-Packaging-Commit: 4443ce142d04f9748005a37ba09f6d47af4ea4b5
+X-Webserver-Companion-Version: 1.0.0
+Valid-Until: Mon, 21 Dec 2026 05:30:21 +0000
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: webserver-companion
+Components: main
+Date: Mon, 14 Dec 2026 05:30:21 +0000
+Label: Webserver-Companion
+Origin: Webserver-Companion
+Suite: webserver-companion
+MD5Sum:
+ c5ddc0c09d4c4b2369c9d650bce8d8b2             1670 main/binary-amd64/Packages
+ ef566dd18f12144d72ad75f875820681              876 main/binary-amd64/Packages.gz
+SHA1:
+ aedf88bbb9e3e7edc48681b73ffbc75dccfc7c32             1670 main/binary-amd64/Packages
+ 44ea13fd303fbd5f1c07909d595d8cf73d1da2d2              876 main/binary-amd64/Packages.gz
+SHA256:
+ eaadd13cbdc6c15fc7ecae96ac6ee767d9da6eb4206de4b19557ca98993010d1             1670 main/binary-amd64/Packages
+ cfca59c60b13cee98b05057fa63bcad30c70ec041fe76301eb5d339899d54080              876 main/binary-amd64/Packages.gz
+SHA512:
+ 24d617cd2c29ac45184c8d16fb3d81ae81bf7466590e8c4f54a1cda69ee740521bfc76bc5e27cd86506acf882e75293a3baec5a8b66f1456c665a8dc500e4371             1670 main/binary-amd64/Packages
+ 7dc1ba4a33c0bd56ca29ca88ce5bba38ee449cdc617dd898c1547f5a17253205b4102507810e677aaf601bcde9646aa66d3e2ec8e2088f441cab34437a1ce0de              876 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQSZo0oekyvUzzofqtVwzzoZnQwT5gUCax9/CgAKCRBwzzoZnQwT
+5jPUAQCLj7ymXSjT6Y3qdewzO/IpU5oHCvgo8tpCwO5eYEinNgEA0ze1yil+F90J
+izx9uHtmJPHNHTBZcc6GXglw8BFpUw4=
+=Lq6v
+-----END PGP SIGNATURE-----

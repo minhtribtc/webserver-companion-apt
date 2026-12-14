@@ -1,0 +1,36 @@
+Package: webserver-host-companion
+Architecture: amd64
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: Webserver maintainers
+Depends: python3, systemd
+Suggests: nginx
+Filename: pool/main/webserver-host-companion/webserver-host-companion_1.0.0_amd64.deb
+Size: 9191188
+MD5sum: 9e288d66bece920ac07a92b498813c6c
+SHA1: bf616768f0c46551eeb701c6308dcdd1e7ea4903
+SHA256: 941a88d8bd6fde8900da742565e59d7af0ae283a4f2586f17392730f8c340358
+SHA512: 4a7bebaa23b4d6e3abdbcf63a63fab1971959f93277f7083da5485ea6404f2336cb097f9a828177fc31fafa9bf33ffec9158375b642c7fb23cad0a1f101ebedc
+Description: Host companion for Webserver on AnOS
+ Installs the private ingress controller and optional PostgreSQL registration,
+ PostgreSQL role ACL and MongoDB staging import authorities. The host administrator
+ registers each service with its own policy.
+
+Package: webserver-redis-cold-companion
+Architecture: amd64
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: Webserver maintainers
+Depends: acl, python3, systemd
+Filename: pool/main/webserver-redis-cold-companion/webserver-redis-cold-companion_1.0.0_amd64.deb
+Size: 1389688
+MD5sum: 57ca11e8ad6842d22b58469dd5e94d81
+SHA1: cb3528968eb84674bfb0d3f0e29ce5cd3bbd6f0c
+SHA256: ddba025d7ffe3563eea090185dcf7aa8a95783525bd702814eaa3741beab28fc
+SHA512: 3b83e137c561b50ece6c92b397153d6600861524cd401b25b1404ec76092e39ba3cbe2ef9ef16a3f2bd5672a6f0e7c15054c70154e4f4bedbd421ccb4afa779d
+Description: Operator-enrolled offline Redis persistence verification for Webserver on AnOS
+ Installs Redis RDB and multipart AOF verifiers and the root enrollment helper.
+ No Redis service, enrollment or account is created by package installation.
+
