@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webserver companion APT channel</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f}
+code,pre{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+pre{background:#f4f4f5;padding:.75rem;overflow-x:auto;border-radius:6px}
+td{padding:.25rem .75rem .25rem 0;vertical-align:top}
+</style>
+</head>
+<body>
+<h1>Webserver companion APT channel</h1>
+<p>Signed Debian snapshots of the host companions of the Webserver app (<code>vn.anwaf.webserver</code>) for AnOS 3.10.0:
+<code>webserver-host-companion</code> and <code>webserver-redis-cold-companion</code>.</p>
+<p><strong>Status:</strong> the signing key is published. No release snapshot is published yet; <code>amd64/</code> appears with Webserver 1.0.0.</p>
+<h2>Signing key</h2>
+<table>
+<tr><td>User ID</td><td><code>AnWAF Webserver companion APT signing key</code></td></tr>
+<tr><td>Algorithm</td><td>Ed25519, sign only, expires 2029-12-13</td></tr>
+<tr><td>Fingerprint</td><td><code>99A34A1E932BD4CF3A1FAAD570CF3A199D0C13E6</code></td></tr>
+<tr><td>Binary key</td><td><a href="webserver-companion.gpg">webserver-companion.gpg</a><br><code>sha256 2e2152c26575b1519040d613b3896f8364619215cdc20f63900c0c56852b5910</code></td></tr>
+<tr><td>Armored key</td><td><a href="webserver-companion.asc">webserver-companion.asc</a></td></tr>
+</table>
+<p>Check the full fingerprint through a second channel (the Webserver release notes) before you trust the key.</p>
+<h2>APT source</h2>
+<pre>Types: deb
+URIs: https://minhtribtc.github.io/webserver-companion-apt/amd64/
+Suites: webserver-companion
+Components: main
+Architectures: amd64
+Signed-By: /etc/apt/keyrings/webserver-companion.gpg 99A34A1E932BD4CF3A1FAAD570CF3A199D0C13E6</pre>
+<p>Full instructions, including APT pinning: <a href="https://github.com/minhtribtc/webserver-companion-apt#readme">README</a>.</p>
+</body>
+</html>
